@@ -1,66 +1,47 @@
-# **Reach the Stars** 🚀💫
-  
-📧 math.sd@hotmail.com
+<h1 align="center">Reach the Stars 🚀💫</h1>
+<p align="center"><i>Final-year Computer Science Student | AI & Computer Vision Enthusiast | Game Developer</i></p>
 
-### Feeding my 🧠 with:
-> **Artificial Cognitive Systems** 🤖🔌
-###
-> **Graphene Properties** 🧲🔍
-###
-
-  ##
-
-<div style="display: flex; justify-content: space-evenly; align-items: center;">
-  <a href="[https://github.com/anuraghazra/github-readme-stats](https://github.com/Matheus-Sanchez)">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=Matheus-Sanchez&show_icons=true&theme=transparent&border_color=025CDA&text_color=80B5E2&border_radius=0.0&count_private=true&locale=pt-br&card_width=520" />
+<p align="center">
+  <a href="mailto:math.sd@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-math.sd%40hotmail.com-025CDA?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" />
   </a>
-  <a href="[Git](https://github.com/Matheus-Sanchez)">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheus-Sanchez&hide_progress=false&theme=transparent&border_color=025CDA&text_color=80B5E2&border_radius=0.0&langs_count=8&locale=pt-br&card_width=520" />
+</p>
+
+## 👨‍💻 About Me
+
+* 🎓 I'm currently in my final year of **Computer Science**.
+* 🔬 Working on an **Artificial Intelligence** project, developing a Convolutional Neural Network (CNN) for medical image classification.
+* 🕹️ Indie game developer currently building a project using **Unity and C#**.
+* 🧠 Feeding my brain with: **Artificial Cognitive Systems** & **Graphene Properties**.
+
+## 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  
+  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+</p>
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <a href="https://github.com/Matheus-Sanchez">
+    <img src="https://github-readme-stats.vercel.app/api?username=Matheus-Sanchez&show_icons=true&theme=transparent&border_color=025CDA&text_color=80B5E2&border_radius=0.0&count_private=true&locale=pt-br&card_width=400" />
+  </a>
+  <a href="https://github.com/Matheus-Sanchez">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheus-Sanchez&hide_progress=false&theme=transparent&border_color=025CDA&text_color=80B5E2&border_radius=0.0&langs_count=8&locale=pt-br&card_width=400" />
   </a>
 </div>
 
-  <div style="display: inline_block"><br>
- 
+<br>
 
-<img align="center" alt="Andre-HTML" height="45" width="45" src="https://www.alura.com.br/assets/api/cursos/html5-css3-primeiros-passos.svg"> 
-<img align="center" alt="Andre-Javascript" height="45" width="45" src="https://www.alura.com.br/assets/api/cursos/javascript-web-paginas-dinamicas.svg">
-<img align="center" alt="Andre-Python" height="45" width="45" src="https://www.alura.com.br/assets/api/cursos/python-entendendo-orientacao-objetos.svg">
-<img align="center" alt="Andre-C++" height="45" width="45" src="https://www.alura.com.br/assets/api/cursos/c-plus-plus-orientacao-objetos-heranca.svg">
-
-
-
-</div>  
-
-##
-
-<div style="display: inline_block"><br>
-
-<img align="center" alt="Andre-Office" height="53" width="63" src="https://geneses.com.br/wp-content/uploads/2021/07/512px-Microsoft_Office_logo_2019%E2%80%93present.svg.png"> 
-<img align="center" alt="Andre-Postman" height="53" width="48" src="https://static-00.iconduck.com/assets.00/postman-icon-497x512-beb7sy75.png"> 
-<img align="center" alt="Andre-Github" height="53" width="53" src="https://cdn4.iconfinder.com/data/icons/iconsimple-logotypes/512/github-512.png">  
-<img align="center" alt="Andre-ChatGPT" height="53" width="53" src="https://cdn3.iconfinder.com/data/icons/artificial-intelligence-ai-glyph/64/openai-gym-Toolkit-algorithm-Reinforcement-Learning_-512.png">
-<img align="center" alt="Andre-Ps" height="53" width="53" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/1200px-Adobe_Photoshop_CC_icon.svg.png"> 
-<img align="center" alt="Andre-VS" height="53" width="53" src="https://code.visualstudio.com/assets/apple-touch-icon.png">
-
-</div>  
-
-  ##
-
-  <!--
-  <div> 
-  <a href="https://pin.it/55pR1xx" target="_blank"><img src="https://img.shields.io/badge/Pinterest-%23E60023.svg?&style=for-the-badge&logo=Pinterest&logoColor=white" target="_blank"></a>
-  <a href="https://www.youtube.com/@andrecoutinho8096" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/andr%C3%A9-coutinho-0a0539163/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="https://steamcommunity.com/profiles/76561199185421332" target="_blank"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" target="_blank"></a>
-  <a href="https://andrecoutinhom.github.io/andre_official_port" target="_blank"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" target="_blank"></a>
-  <a href="https://andrecoutinhom.github.io/book_port/" target="_blank"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=blue" target="_blank"></a>
-
-
-
-
-  </div>
-  -->
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Matheus-Sanchez&bg_color=0d1117&color=025CDA&line=025CDA&point=80B5E2&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Matheus-Sanchez&bg_color=0d1117&color=025CDA&line=025CDA&point=80B5E2&area=true&hide_border=true" alt="Matheus's GitHub Activity Graph" />
+</div>
