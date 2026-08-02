@@ -38,18 +38,13 @@ Atuo como **monitor no TIC em Trilhas**, contribuindo com o acompanhamento e o a
   <img src="https://img.shields.io/badge/Data%20Analysis-4B8BBE?style=for-the-badge&logo=pandas&logoColor=white" alt="Análise de dados" />
 </p>
 
-## Estatísticas do GitHub
+## Atividade no GitHub
 
-<div align="center">
-  <a href="https://github.com/Matheus-Sanchez">
-    <img src="https://github-readme-stats.vercel.app/api?username=Matheus-Sanchez&show_icons=true&theme=transparent&border_color=025CDA&text_color=80B5E2&border_radius=0&count_private=true&locale=pt-br&card_width=400" alt="Estatísticas do GitHub de Matheus Sanchez" />
+<p align="center">
+  <a href="https://github.com/Matheus-Sanchez?tab=repositories">
+    <img src="https://img.shields.io/badge/Explorar%20reposit%C3%B3rios-025CDA?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositórios de Matheus Sanchez" />
   </a>
-  <a href="https://github.com/Matheus-Sanchez">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheus-Sanchez&hide_progress=false&theme=transparent&border_color=025CDA&text_color=80B5E2&border_radius=0&langs_count=8&locale=pt-br&card_width=400" alt="Linguagens mais usadas por Matheus Sanchez" />
-  </a>
-</div>
-
-<br />
+</p>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Matheus-Sanchez&bg_color=0d1117&color=025CDA&line=025CDA&point=80B5E2&area=true&hide_border=true" alt="Gráfico de atividade do GitHub de Matheus Sanchez" />
