@@ -16,9 +16,9 @@
 
 ## Sobre mim
 
-Sou graduando em Ciência da Computação no Centro Universitário Senac, com experiência em projetos de desenvolvimento de software, inteligência artificial, automação e análise de dados. Trabalho com aplicações, APIs, bancos de dados e experimentos computacionais, buscando soluções que sejam testáveis, documentadas e reproduzíveis.
+Sou graduando em Ciência da Computação no Centro Universitário Senac, em fase de conclusão do curso, com experiência em projetos de desenvolvimento de software, inteligência artificial, automação e análise de dados. Trabalho com aplicações, APIs, bancos de dados e experimentos computacionais, buscando soluções que sejam testáveis, documentadas e reproduzíveis.
 
-Atuo como monitor no **TIC em Trilhas**, apoiando estudantes em sua formação tecnológica. Na pesquisa acadêmica, desenvolvo um TCC sobre a comparação experimental entre redes neurais convolucionais clássicas e modelos híbridos quântico-clássicos, considerando qualidade preditiva, desempenho e custo computacional.
+Atuo como monitor no **TIC em Trilhas**, apoiando estudantes em sua formação tecnológica. Na pesquisa acadêmica, desenvolvo um TCC sobre a comparação experimental entre redes neurais convolucionais clássicas e modelos híbridos quântico-clássicos, considerando qualidade preditiva, desempenho e custo computacional. A apresentação do TCC está prevista para dezembro de 2026.
 
 **Estou aberto a novas oportunidades profissionais** em desenvolvimento de software (backend ou full stack), inteligência artificial, machine learning, dados e automação.
 
@@ -74,7 +74,7 @@ Simulação quântica · benchmarking CPU/GPU · telemetria · análise experime
 
 ## Formação e pesquisa
 
-**Bacharelado em Ciência da Computação — Centro Universitário Senac**
+**Bacharelado em Ciência da Computação — Centro Universitário Senac (em andamento)**
 
 - Monitoria tecnológica no TIC em Trilhas.
 - Experiência em iniciação científica envolvendo redes neurais convolucionais e computação quântica.
