@@ -1,51 +1,86 @@
-<h1 align="center">Olá, eu sou Matheus Sanchez 👋</h1>
+<h1 align="center">Matheus Sanchez</h1>
 
 <p align="center">
-  Estudante de Ciência da Computação · Desenvolvimento de Software · Inteligência Artificial · Dados
+  <strong>Desenvolvimento de Software · Inteligência Artificial · Engenharia de Dados e Automação</strong>
 </p>
 
 <p align="center">
-  <a href="mailto:math.sd@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-math.sd%40hotmail.com-025CDA?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Enviar e-mail para Matheus" />
-  </a>
+  Ciência da Computação | Centro Universitário Senac | São Paulo, Brasil
+</p>
+
+<p align="center">
+  <a href="mailto:math.sd@hotmail.com"><img src="https://img.shields.io/badge/E--mail-2563EB?style=flat-square&logo=maildotru&logoColor=white" alt="E-mail" /></a>
+  <a href="https://github.com/Matheus-Sanchez?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="Repositórios no GitHub" /></a>
+  <img src="https://img.shields.io/badge/Dispon%C3%ADvel%20para-novas%20oportunidades-15803D?style=flat-square" alt="Aberto a novas oportunidades" />
 </p>
 
 ## Sobre mim
 
-Sou estudante de Ciência da Computação, interessado em transformar tecnologia em soluções práticas. Tenho experiência com desenvolvimento de software, análise de dados e inteligência artificial, além de interesse contínuo em computação quântica.
+Sou graduando em Ciência da Computação no Centro Universitário Senac, com experiência em projetos de desenvolvimento de software, inteligência artificial, automação e análise de dados. Trabalho com aplicações, APIs, bancos de dados e experimentos computacionais, buscando soluções que sejam testáveis, documentadas e reproduzíveis.
 
-Atuo como **monitor no TIC em Trilhas**, contribuindo com o acompanhamento e o apoio à jornada de aprendizado em tecnologia.
+Atuo como monitor no **TIC em Trilhas**, apoiando estudantes em sua formação tecnológica. Na pesquisa acadêmica, desenvolvo um TCC sobre a comparação experimental entre redes neurais convolucionais clássicas e modelos híbridos quântico-clássicos, considerando qualidade preditiva, desempenho e custo computacional.
 
-## Experiências e áreas de interesse
+**Estou aberto a novas oportunidades profissionais** em desenvolvimento de software (backend ou full stack), inteligência artificial, machine learning, dados e automação.
 
-- Desenvolvimento com **C, C#, Python e React**
-- Criação de aplicações e organização de ambientes com **Docker**
-- **Inteligência Artificial**, incluindo treinamento e experimentação com modelos
-- **Análise de dados** para gerar insights e apoiar decisões
-- Estudos e exploração de conceitos de **computação quântica**
-- Desenvolvimento de jogos e aplicações com **Unity e C#**
+## Projetos em destaque
 
-## Tecnologias
+| Projeto | O que desenvolvemos / investigamos | Tecnologias |
+| :--- | :--- | :--- |
+| [Agente-LLM](https://github.com/Matheus-Sanchez/Agente-LLM) | Assistente de reposição de estoque desenvolvido em equipe, com recuperação de documentos, ferramentas locais, validações e aprovação humana. | Python, LangGraph, LLMs, RAG, MCP, SQLite |
+| [Git Scraper](https://github.com/Matheus-Sanchez/git-scraper) | Monitoramento automatizado de preços, ranking de ofertas, histórico em JSON, dashboard estático e pipeline de testes. | JavaScript, Node.js, Playwright, GitHub Actions, GitHub Pages |
+| [Quantum Bench](https://github.com/Matheus-Sanchez/quantum-bench) | Framework de benchmarking de simuladores quânticos, com medição de tempo, memória, utilização de recursos e validação de resultados. | Python, Qiskit Aer, PennyLane, Qulacs, CUDA |
+| [TensorFlow Metal vs. CUDA](https://github.com/Matheus-Sanchez/tensorflow-metal-cuda-benchmark) | Microbenchmarks reproduzíveis para comparar operações matriciais e passos de treinamento de CNNs em Apple Silicon e NVIDIA. | Python, TensorFlow, Metal, CUDA, WSL2 |
+| [Fanorona](https://github.com/Matheus-Sanchez/Fanorona) | Implementação de um jogo de estratégia com inteligência artificial baseada em busca de estados e Minimax. | Python, algoritmos de busca, IA |
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Inteligência Artificial" />
-  <img src="https://img.shields.io/badge/Data%20Analysis-4B8BBE?style=for-the-badge&logo=pandas&logoColor=white" alt="Análise de dados" />
-</p>
+## Tecnologias e competências
 
-## Atividade no GitHub
+**Linguagens**
 
-<p align="center">
-  <a href="https://github.com/Matheus-Sanchez?tab=repositories">
-    <img src="https://img.shields.io/badge/Explorar%20reposit%C3%B3rios-025CDA?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositórios de Matheus Sanchez" />
-  </a>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Matheus-Sanchez&bg_color=0d1117&color=025CDA&line=025CDA&point=80B5E2&area=true&hide_border=true" alt="Gráfico de atividade do GitHub de Matheus Sanchez" />
-</div>
+**Desenvolvimento de software**
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+APIs REST · ASP.NET Core · SQL Server · SQLite · testes automatizados · controle de versão
+
+**Inteligência artificial e dados**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+
+Machine learning · deep learning · visão computacional · avaliação de modelos · agentes LLM · RAG · MCP
+
+**Computação científica e desempenho**
+
+![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white)
+![PennyLane](https://img.shields.io/badge/PennyLane-364BBA?style=flat-square)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+Simulação quântica · benchmarking CPU/GPU · telemetria · análise experimental · Windows, Linux e macOS
+
+## Formação e pesquisa
+
+**Bacharelado em Ciência da Computação — Centro Universitário Senac**
+
+- Monitoria tecnológica no TIC em Trilhas.
+- Experiência em iniciação científica envolvendo redes neurais convolucionais e computação quântica.
+- TCC voltado à avaliação de CNNs clássicas e híbridas quântico-clássicas com TensorFlow, Qiskit e PennyLane.
+- Interesse em engenharia de software, IA aplicada, sistemas inteligentes e tecnologias emergentes.
+
+## Contato
+
+Estou em busca de desafios que envolvam desenvolvimento de soluções, resolução de problemas e aprendizado contínuo. Para oportunidades, projetos ou colaboração, entre em contato pelo **[e-mail](mailto:math.sd@hotmail.com)** ou explore meus **[repositórios públicos](https://github.com/Matheus-Sanchez?tab=repositories)**.
