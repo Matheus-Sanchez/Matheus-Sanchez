@@ -28,7 +28,7 @@ Atuo como monitor no **TIC em Trilhas**, apoiando estudantes em sua formação t
 | :--- | :--- | :--- |
 | [Agente-LLM](https://github.com/Matheus-Sanchez/Agente-LLM) | Assistente de reposição de estoque desenvolvido em equipe, com recuperação de documentos, ferramentas locais, validações e aprovação humana. | Python, LangGraph, LLMs, RAG, MCP, SQLite |
 | [Git Scraper](https://github.com/Matheus-Sanchez/git-scraper) | Monitoramento automatizado de preços, ranking de ofertas, histórico em JSON, dashboard estático e pipeline de testes. | JavaScript, Node.js, Playwright, GitHub Actions, GitHub Pages |
-| [Quantum Bench](https://github.com/Matheus-Sanchez/quantum-bench) | Framework de benchmarking de simuladores quânticos, com medição de tempo, memória, utilização de recursos e validação de resultados. | Python, Qiskit Aer, PennyLane, Qulacs, CUDA |
+| [Quantum Bench](https://github.com/Matheus-Sanchez/quantum-bench) | Aplicação local para executar benchmarks de simulação de circuitos quânticos com Qiskit e monitorar tempo de execução e consumo de recursos de hardware (CPU, GPU e memória). | Python, Qiskit Aer, CUDA, WSL2 |
 | [TensorFlow Metal vs. CUDA](https://github.com/Matheus-Sanchez/tensorflow-metal-cuda-benchmark) | Microbenchmarks reproduzíveis para comparar operações matriciais e passos de treinamento de CNNs em Apple Silicon e NVIDIA. | Python, TensorFlow, Metal, CUDA, WSL2 |
 | [Fanorona](https://github.com/Matheus-Sanchez/Fanorona) | Jogo de estratégia com Minimax, poda alfa-beta e Q-Learning experimental. [Jogar no navegador](https://matheus-sanchez.github.io/Fanorona/). | Python, Pygame, JavaScript, Minimax, Q-Learning |
 
