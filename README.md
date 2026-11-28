@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/matheus-sanchez-duda/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:math.sd@hotmail.com"><img src="https://img.shields.io/badge/E--mail-2563EB?style=flat-square&logo=maildotru&logoColor=white" alt="E-mail" /></a>
   <a href="https://github.com/Matheus-Sanchez?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="Repositórios no GitHub" /></a>
   <img src="https://img.shields.io/badge/Dispon%C3%ADvel%20para-novas%20oportunidades-15803D?style=flat-square" alt="Aberto a novas oportunidades" />
@@ -83,4 +84,4 @@ Simulação quântica · benchmarking CPU/GPU · telemetria · análise experime
 
 ## Contato
 
-Estou em busca de desafios que envolvam desenvolvimento de soluções, resolução de problemas e aprendizado contínuo. Para oportunidades, projetos ou colaboração, entre em contato pelo **[e-mail](mailto:math.sd@hotmail.com)** ou explore meus **[repositórios públicos](https://github.com/Matheus-Sanchez?tab=repositories)**.
+Estou em busca de desafios que envolvam desenvolvimento de soluções, resolução de problemas e aprendizado contínuo. Para oportunidades, projetos ou colaboração, entre em contato pelo **[e-mail](mailto:math.sd@hotmail.com)** pelo **[LinkedIn](https://www.linkedin.com/in/matheus-sanchez-duda/)** ou explore meus **[repositórios públicos](https://github.com/Matheus-Sanchez?tab=repositories)**.
